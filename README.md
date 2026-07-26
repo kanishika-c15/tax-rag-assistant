@@ -1,4 +1,4 @@
-<!-- <img width="1824" height="900" alt="Animation" src="https://github.com/user-attachments/assets/004e34f2-ce92-4a62-a096-293e5de01887" /> -->
+<img width="1824" height="900" alt="Animation" src="https://github.com/user-attachments/assets/004e34f2-ce92-4a62-a096-293e5de01887" /> 
 # Indian Tax RAG Assistant
 
 An end-to-end Retrieval-Augmented Generation (RAG) system for querying the Indian Income Tax Act, Finance Acts, and CBDT Circulars using natural language.
